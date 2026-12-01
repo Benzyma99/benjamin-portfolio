@@ -45,6 +45,16 @@ const projects = [
     github: "https://github.com/Benzyma99/BE-A3-Auth-Login",
   },
   {
+    number: "07",
+    title: "Abuja Idealist – Organisation Website & Volunteer Platform",
+    status: "Completed",
+    description:
+      "A digital platform for Abuja Idealist featuring organisation information, programmes, projects, events, news and an online volunteer application system, with an admin area for reviewing applications and managing their status.",
+    technologies: ["React", "JavaScript", "Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "JWT"],
+    github: "https://github.com/Benzyma99/abujaidealist",
+    website: "https://abujaidealist.vercel.app/",
+  },
+  {
     number: "06",
     title: "PDF Report Generator",
     status: "Completed",
@@ -276,14 +286,26 @@ export default function Home() {
                     </span>
                   </div>
 
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-zinc-400 transition hover:text-white"
-                  >
-                    GitHub ↗
-                  </a>
+                  <div className="flex items-center gap-4">
+                    {"website" in project && project.website && (
+                      <a
+                        href={project.website}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm text-zinc-400 transition hover:text-white"
+                      >
+                        Live website ↗
+                      </a>
+                    )}
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-zinc-400 transition hover:text-white"
+                    >
+                      GitHub ↗
+                    </a>
+                  </div>
                 </div>
 
                 <h3 className="mt-12 text-2xl font-semibold">
