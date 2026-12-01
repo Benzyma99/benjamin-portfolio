@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Benjamin Emmanuel | Backend Developer",
+  title: "Benjamin Emmanuel | Backend Developer & AI/ML Engineer",
   description:
-    "Benjamin Emmanuel is a Backend Developer building APIs and practical backend systems with Python, FastAPI, TypeScript and Next.js.",
+    "Benjamin Emmanuel is a Backend Developer and AI & Machine Learning Engineer working with Python, FastAPI, APIs, databases and AI technologies.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
