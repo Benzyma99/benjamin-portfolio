@@ -2,32 +2,56 @@ const projects = [
   {
     number: "01",
     title: "LLM-Powered Support Triage API",
+    status: "Completed",
     description:
-      "An AI-powered backend API built with Python and FastAPI that uses an LLM to classify and route support requests with validation and reliable error handling.",
-    technologies: ["Python", "FastAPI", "LLM API", "REST API"],
+      "A Python and FastAPI service that uses a language model to classify customer-support messages by category and urgency. It validates structured model responses, attempts to repair invalid output, and records LLM call logs.",
+    technologies: ["Python", "FastAPI", "LLM API", "Pydantic", "REST API"],
     github: "https://github.com/Benzyma99/flyrank-week7-llm-triage-api",
   },
   {
     number: "02",
-    title: "Authentication REST API",
+    title: "AI Workflow System",
+    status: "Completed",
     description:
-      "An authentication API built with Next.js, TypeScript and Supabase, featuring JWT access control, protected routes and Swagger documentation.",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "Supabase",
-      "JWT",
-      "Swagger",
-    ],
-    github: "https://github.com/Benzyma99/BE-A3-Auth-Login",
+      "A visual workflow builder where AI decision nodes evaluate prompts and return YES or NO to determine the next path. The system uses React Flow to visualise workflows and Inngest to manage execution, with workflow import and export features.",
+    technologies: ["Next.js", "TypeScript", "React Flow", "Inngest", "OpenAI SDK"],
+    github: "https://github.com/Benzyma99/ai-workflow-system",
   },
   {
     number: "03",
-    title: "FlyRank Task Management API",
+    title: "Machine Learning: Classification & Price Prediction",
+    status: "Completed",
     description:
-      "A RESTful CRUD API built with Python and FastAPI during my FlyRank Backend Development Internship.",
-    technologies: ["Python", "FastAPI", "REST API", "CRUD"],
-    github: "https://github.com/Benzyma99/FlyRank-internship-",
+      "A collection of supervised machine learning projects covering Iris flower classification and California housing price prediction. Includes data preprocessing, model training, comparison and evaluation using classification and regression metrics.",
+    technologies: ["Python", "Pandas", "Scikit-learn", "Matplotlib", "Jupyter"],
+    github: "https://github.com/Benzyma99/atheon-ml-internship",
+  },
+  {
+    number: "04",
+    title: "Usage Metering & Billing Engine",
+    status: "In development",
+    description:
+      "A FastAPI service that records tenant API and AI-token usage, enforces subscription quotas, prevents duplicate usage records and calculates usage costs. The metering foundation is implemented; the full billing system remains in development.",
+    technologies: ["Python", "FastAPI", "SQLAlchemy", "SQLite", "Alembic", "pytest"],
+    github: "https://github.com/Benzyma99/flyrank-capstone-metering-billing",
+  },
+  {
+    number: "05",
+    title: "Authentication REST API",
+    status: "Completed",
+    description:
+      "An authentication API built with Next.js and Supabase Auth. It supports user registration, login, logout, JWT-based access control, protected routes and interactive Swagger documentation.",
+    technologies: ["Next.js", "TypeScript", "Supabase", "JWT", "Swagger"],
+    github: "https://github.com/Benzyma99/BE-A3-Auth-Login",
+  },
+  {
+    number: "06",
+    title: "PDF Report Generator",
+    status: "Completed",
+    description:
+      "A Node.js and Express application that retrieves bookstore data from SQLite, builds an HTML report, generates a PDF using Playwright, and provides report retrieval and download endpoints.",
+    technologies: ["Node.js", "Express", "SQLite", "Playwright", "PDF Generation"],
+    github: "https://github.com/Benzyma99/pdf-report-generator",
   },
 ];
 
@@ -239,9 +263,18 @@ export default function Home() {
                 className="group rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8 transition duration-300 hover:-translate-y-1 hover:border-zinc-600"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-zinc-600">
-                    {project.number}
-                  </span>
+                  <div className="flex items-center gap-3">
+                    <span className="text-sm text-zinc-600">
+                      {project.number}
+                    </span>
+                    <span className={`rounded-full border px-3 py-1 text-xs ${
+                      project.status === "Completed"
+                        ? "border-emerald-900/70 text-emerald-400"
+                        : "border-amber-900/70 text-amber-400"
+                    }`}>
+                      {project.status}
+                    </span>
+                  </div>
 
                   <a
                     href={project.github}
