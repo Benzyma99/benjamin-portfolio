@@ -34,16 +34,20 @@ const projects = [
 const skills = [
   "Python",
   "FastAPI",
-  "PostgreSQL",
-  "LLM APIs",
-  "TypeScript",
-  "Next.js",
-  "Supabase",
   "REST APIs",
-  "JWT",
-  "Swagger / OpenAPI",
+  "Pydantic",
+  "LLM API Integration",
+  "Scikit-learn",
+  "FastAI",
+  "PostgreSQL",
+  "SQLite",
+  "Supabase",
   "Git",
   "GitHub",
+  "Docker",
+  "TypeScript",
+  "Next.js",
+  "Uvicorn",
 ];
 
 export default function Home() {
@@ -107,15 +111,12 @@ export default function Home() {
 
             {/* Headline */}
             <h2 className="mt-8 max-w-3xl text-2xl font-semibold leading-tight text-zinc-200 sm:text-3xl">
-              Back-end AI Engineer building reliable APIs and AI-powered
-              backend systems.
+              Backend Developer | AI & Machine Learning Engineer.
             </h2>
 
             {/* Introduction */}
             <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-400 sm:text-xl">
-              I build practical backend applications with Python, FastAPI,
-              PostgreSQL and LLM APIs, with a focus on reliable, useful
-              software.
+              I build backend applications and explore AI and machine learning to create practical software solutions. My work includes API development, database integration and connecting applications to AI services.
             </p>
 
             {/* Hero Buttons */}
@@ -178,7 +179,8 @@ export default function Home() {
                   "Python",
                   "FastAPI",
                   "PostgreSQL",
-                  "LLM APIs",
+                  "LLM API Integration",
+                  "Scikit-learn",
                   "TypeScript",
                 ].map((technology) => (
                   <span
@@ -203,14 +205,17 @@ export default function Home() {
 
           <div className="mt-8 grid gap-10 md:grid-cols-2">
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-              Building backend systems that solve practical problems.
+              Building practical software with backend engineering and AI.
             </h2>
 
             <p className="leading-8 text-zinc-400">
-              I am developing my career in back-end AI engineering through
-              hands-on projects and my FlyRank internship. My work focuses on
-              building APIs, integrating AI capabilities, working with
-              databases and learning how to design reliable backend systems.
+              I am a Backend Developer and AI & Machine Learning Engineer focused on developing practical software solutions and intelligent applications.
+
+              My technical interests include backend development, API design, database management, artificial intelligence and machine learning.
+
+              I work with Python, FastAPI, PostgreSQL and modern development tools. Through hands-on projects, internships and continuous learning, I am strengthening my ability to build reliable backend systems and integrate AI capabilities into real-world applications.
+
+              I am passionate about technology, continuous improvement and building solutions that make a meaningful difference.
             </p>
           </div>
         </div>
@@ -280,7 +285,7 @@ export default function Home() {
           </p>
 
           <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
-            Tools I work with
+            Tools and technologies I work with
           </h2>
 
           <div className="mt-10 flex flex-wrap gap-3">
@@ -308,9 +313,7 @@ export default function Home() {
           </h2>
 
           <p className="mt-6 max-w-xl leading-7 text-zinc-400">
-            I&apos;m interested in back-end AI engineering, APIs and
-            opportunities where I can continue learning while building useful
-            software.
+            I am interested in backend development, AI and machine learning opportunities where I can contribute, keep learning and build useful software.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
