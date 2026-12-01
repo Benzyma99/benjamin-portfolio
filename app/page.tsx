@@ -97,6 +97,9 @@ export default function Home() {
           <a href="#about" className="transition hover:text-white">
             About
           </a>
+          <a href="#experience" className="transition hover:text-white">
+            Experience
+          </a>
           <a href="#projects" className="transition hover:text-white">
             Projects
           </a>
@@ -251,6 +254,63 @@ export default function Home() {
 
               I am passionate about technology, continuous improvement and building solutions that make a meaningful difference.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Experience */}
+      <section id="experience" className="border-t border-zinc-900 px-6 py-24">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-sm uppercase tracking-[0.25em] text-zinc-600">
+            Professional experience
+          </p>
+
+          <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
+            Experience
+          </h2>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-2">
+            <article className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <span className="text-sm text-emerald-400">Current</span>
+                <span className="text-sm text-zinc-500">Internship</span>
+              </div>
+              <h3 className="mt-5 text-2xl font-semibold">
+                Machine Learning & Data Science Intern
+              </h3>
+              <p className="mt-2 text-zinc-400">Datheon</p>
+              <p className="mt-5 leading-7 text-zinc-400">
+                Working on practical machine learning tasks using Python, including data preparation, model training and evaluation. The work includes classification and regression projects, interpreting model performance and documenting project results.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-2">
+                {["Python", "Pandas", "Scikit-learn", "Jupyter", "Machine Learning"].map((technology) => (
+                  <span key={technology} className="rounded-full bg-zinc-800 px-3 py-1 text-xs text-zinc-400">
+                    {technology}
+                  </span>
+                ))}
+              </div>
+            </article>
+
+            <article className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <span className="text-sm text-zinc-400">Completed — September 2026</span>
+                <span className="text-sm text-zinc-500">Internship</span>
+              </div>
+              <h3 className="mt-5 text-2xl font-semibold">
+                Back-end AI Engineering Intern
+              </h3>
+              <p className="mt-2 text-zinc-400">FlyRank AI</p>
+              <p className="mt-5 leading-7 text-zinc-400">
+                Gained hands-on experience building backend services with Python and FastAPI. Worked on REST API development, authentication, database integration and AI-related workflows, including connecting applications to language model services.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-2">
+                {["Python", "FastAPI", "REST APIs", "Databases", "LLM Integration"].map((technology) => (
+                  <span key={technology} className="rounded-full bg-zinc-800 px-3 py-1 text-xs text-zinc-400">
+                    {technology}
+                  </span>
+                ))}
+              </div>
+            </article>
           </div>
         </div>
       </section>
